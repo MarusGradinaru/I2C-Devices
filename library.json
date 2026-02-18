@@ -1,0 +1,20 @@
+{
+  "name": "I2CDevices",
+  "version": "1.0.0",
+  "description": "A collection of I2C device drivers",
+  "keywords": "i2c, sensor, bme280, aht25, tmp275",
+  "headers": "I2CDevices.h",
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/MarusGradinaru/I2C-Devices.git"
+  },
+  "authors":
+  {
+    "name": "Marus Alexander",
+    "email": "marus.gradinaru@gmail.com",
+    "maintainer": true
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
